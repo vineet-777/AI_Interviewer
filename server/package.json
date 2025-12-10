@@ -1,0 +1,19 @@
+{
+    "name": "ai-mock-interview-server",
+    "version": "1.0.0",
+    "description": "Backend server for AI Mock Interview app",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "node --watch index.js"
+    },
+    "dependencies": {
+        "groq-sdk": "^0.5.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "express": "^4.21.2",
+        "sql.js": "^1.11.0",
+        "uuid": "^11.0.3"
+    }
+}
